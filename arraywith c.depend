@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1783891861 source:d:\minu\arraywith c\main.c
+	<stdio.h>
+	<stdlib.h>
+
