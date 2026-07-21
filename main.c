@@ -1,22 +1,19 @@
 #include <stdio.h>
 int main() {
-int a[10];
+int a[7]={-99,45,100,37,89,-327,245};
+int max =a[0];
 int i;
-int sum=0;
 
 
- printf("enter the values : \n");
-
-for (i=0; i<10; i++){
-    scanf("%d", &a[i]);
-}
-for (i=0; i<10; i++)
-    {
-        sum =sum+a[i];
+for(i=1;i<7;i++)
+{
+    if( a[i] > max)
+        {
+        max = a[i];
     }
- printf("enter the sum of all values: %d\n  ",sum);
 
-
+}
+printf("max valus is = %d\n",max);
 return 0;
 }
 
