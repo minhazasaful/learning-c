@@ -1,25 +1,23 @@
 #include <stdio.h>
-#include <stdlib.h>
+int main() {
+int a[10];
+int i;
+int sum=0;
 
-int main()
 
+ printf("enter the values : \n");
 
-{
-    int marks;
-    printf("enter your number : ");
-    scanf("%d",&marks);
-
-    if(marks>=80)
-        {
-    printf("A+");
-    }
-else if(marks>=70)
-    {
-    printf("A");
+for (i=0; i<10; i++){
+    scanf("%d", &a[i]);
 }
-else {
-    printf("Fail");
+for (i=0; i<10; i++)
+    {
+        sum =sum+a[i];
     }
+ printf("enter the sum of all values: %d\n  ",sum);
 
-    return 0;
- }
+
+return 0;
+}
+
+
