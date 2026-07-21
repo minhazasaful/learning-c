@@ -1,5 +1,8 @@
 # depslib dependency file v1.0
-1783891861 source:d:\minu\arraywith c\main.c
+1783896325 source:d:\minu\arraywith c\main.c
+	<stdio.h>
+
+1783896004 source:d:\minu\arraywith c\loop.c
 	<stdio.h>
 	<stdlib.h>
 
