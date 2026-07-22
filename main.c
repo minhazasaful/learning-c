@@ -1,19 +1,27 @@
 #include <stdio.h>
 int main() {
-int a[7]={-99,45,100,37,89,-327,245};
-int max =a[0];
-int i;
+ int i;
+ float a[5],b[5],ab[5];
+ printf("enter the value of A: \n");
+ for (i=0;i<5;i++)
+    {
+    scanf("%f",&a[i]);
+ }
+ printf("enter the value of B: \n");
+ for (i=0;i<5;i++)
+    {
+    scanf("%f",&b[i]);
+ }
 
-
-for(i=1;i<7;i++)
-{
-    if( a[i] > max)
-        {
-        max = a[i];
-    }
-
-}
-printf("max valus is = %d\n",max);
+ for (i=0;i<5;i++)
+    {
+     ab[i]=a[i]+b[i];
+ }
+ printf("values of AB array: \n");
+ for(i=0;i<5;i++)
+    {
+    printf("%.2f\n",ab[i]);
+ }
 return 0;
 }
 
